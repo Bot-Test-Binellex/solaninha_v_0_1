@@ -1,0 +1,5 @@
+{
+  "name": "Solaninha",
+  "description": "Um dashboard para monitorar e visualizar um bot automatizado de trading de criptomoedas (Sol) com alavancagem. Exibe dados de mercado em tempo real, indicadores técnicos, sinais de trade e atividade do bot com base em uma estratégia pré-definida.",
+  "requestFramePermissions": []
+}
